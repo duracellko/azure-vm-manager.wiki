@@ -11,10 +11,10 @@ Before starting open folder, where you unzipped deployment package. Open **Web**
 At first you need to create new X.509 certificate. For this, you can use **MakeCert.exe** tool that is part of Windows SDK. If you don't have it yet, download and install Windows SDK from <http://www.microsoft.com/en-us/download/details.aspx?id=8279>
 
 Now open command prompt and type:
-
-	cd "C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Bin"
-	MakeCert -n "CN=YourName" -r -pe -ss My
-
+```
+cd "C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Bin"
+MakeCert -n "CN=YourName" -r -pe -ss My
+```
 where _YourName_ identifies you or your application.
 
 Certificate was created and stored in your personal store.
@@ -76,17 +76,15 @@ Enter password you specified to secure your private key certificate. Encrypted p
 Open **Web.config** file in Web folder of deployment package.
 * Find setting **WindowsAzureClientCertificatePassword** and paste encrypted password into value attribute.
 * Find setting **WindowsAzureClientCertificate** and verify that the path is correct for your private key certificate.
-
-Web.config fragment
-
-	<appSettings>
-		...
-		<add key="WindowsAzureSubscriptionID" value="{subscription_id}" />
-		<add key="WindowsAzureClientCertificate" value="App_Data\ClientCertificate.pfx" />
-		<add key="WindowsAzureClientCertificatePassword" value="K8yiJqTC4RCL+VvpKPEAvX8zbCP5oRU43Wddx3DY8xOa/0r3ZBDSyXtodj5entWk"/>
-		<add key="ida:FederationMetadataLocation" value="https://login.windows.net/{active_directory_id}/federationmetadata/2007-06/federationmetadata.xml" />
-	</appSettings>
-
+```xml
+<appSettings>
+	...
+	<add key="WindowsAzureSubscriptionID" value="{subscription_id}" />
+	<add key="WindowsAzureClientCertificate" value="App_Data\ClientCertificate.pfx" />
+	<add key="WindowsAzureClientCertificatePassword" value="K8yiJqTC4RCL+VvpKPEAvX8zbCP5oRU43Wddx3DY8xOa/0r3ZBDSyXtodj5entWk"/>
+	<add key="ida:FederationMetadataLocation" value="https://login.windows.net/{active_directory_id}/federationmetadata/2007-06/federationmetadata.xml" />
+</appSettings>
+```
 Save the Web.config.
 
 ## Upload public key certificate
