@@ -12,8 +12,9 @@ At first you need to create new X.509 certificate. For this, you can use **MakeC
 
 Now open command prompt and type:
 
-`	cd "C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Bin"
-	MakeCert -n "CN=YourName" -r -pe -ss My`
+	cd "C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Bin"
+	MakeCert -n "CN=YourName" -r -pe -ss My
+
 where _YourName_ identifies you or your application.
 
 Certificate was created and stored in your personal store.
