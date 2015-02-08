@@ -8,7 +8,7 @@ It enables you to start, stop and connect to virtual machines in Microsoft Azure
 
 It is possible very easy to enable access only to users in your [Azure Active Directory](http://azure.microsoft.com/en-us/documentation/services/active-directory/).
 
-![Simple Azure Virtual Machines Manager screenshot](wiki/images/azure-vm-manager.png)
+![Simple Azure Virtual Machines Manager screenshot](wiki/images/azure_vm_manager.png)
 
 ## How to...
 
