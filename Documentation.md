@@ -5,6 +5,6 @@ Simple Azure Virtual Machines Manager (SAVMM) was developed with one thing in mi
 ## Setup
 
 After downloading and unzipping SAVMM release file there must be setup following things:
-* [Setup management certificate](Setup_management_cetificate)
-* [Setup Active Directory](Setup_active_directory)
-* [Deploy Web site](Deploy_web_site)
+* [Setup management certificate](Setup management cetificate)
+* [Setup Active Directory](Setup active directory)
+* [Deploy Web site](Deploy web site)
