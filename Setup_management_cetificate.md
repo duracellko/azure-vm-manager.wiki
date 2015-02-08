@@ -11,8 +11,9 @@ Before starting open folder, where you unzipped deployment package. Open **Web**
 At first you need to create new X.509 certificate. For this, you can use **MakeCert.exe** tool that is part of Windows SDK. If you don't have it yet, download and install Windows SDK from <http://www.microsoft.com/en-us/download/details.aspx?id=8279>
 
 Now open command prompt and type:
-	cd "C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Bin"
-	MakeCert -n "CN=YourName" -r -pe -ss My
+
+`	cd "C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Bin"
+	MakeCert -n "CN=YourName" -r -pe -ss My`
 where _YourName_ identifies you or your application.
 
 Certificate was created and stored in your personal store.
