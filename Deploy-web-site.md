@@ -6,12 +6,13 @@ Open [Windows Azure Management Portal](https://manage.windowsazure.com/). Open s
 
 Open **Web.config** file in **Web** folder in deployment package.
 Find setting **WindowsAzureSubscriptionID** and set value attribute to Subscription ID obtained in previous step.
-
-	<appSettings>
-		...
-		<add key="WindowsAzureSubscriptionID" value="{subscription_id}" />
-		...
-	</appSettings>
+```xml
+<appSettings>
+	...
+	<add key="WindowsAzureSubscriptionID" value="{subscription_id}" />
+	...
+</appSettings>
+```
 
 Save the Web.config file.
 
