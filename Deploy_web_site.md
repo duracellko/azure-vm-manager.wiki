@@ -40,7 +40,6 @@ At the **Dashboard** find **Deployment / FTP user** setting and keep note of the
 Open folder **site/wwwroot**. And copy all files from **Web** folder of deployment package to the **wwwroot** folder.
 
 ![upload web site](Deploy_web_site/upload_web_site.png)
-[image:UploadWebSite.png]
 
 Now the web site is ready to use. Open the web site (URL can be found again at Dashboard). Select Virtual Machines from menu. Login with credentials specified in Active Directory. First time you will be prompted to change password. And now you can start and stop virtual machines in your Windows Azure subscription.
 
