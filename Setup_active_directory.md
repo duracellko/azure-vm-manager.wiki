@@ -39,12 +39,14 @@ Copy **Federation Metadata Document** URL to clipboard.
 Open **Web.config** file in **Web** folder of deployment package.
 
 Find setting **ida:FederationMetadataLocation** and set value attribute to URL **Federation Metadata Document** from previous step.
+
 	<appSettings>
 		...
 		<add key="ida:FederationMetadataLocation" value="https://login.windows.net/47331a76-e3e0-43e1-ac26-acd114538ef8/federationmetadata/2007-06/federationmetadata.xml" />
 	</appSettings>
 
 Find element **system.identityModel** and go to element _system.identityModel/identityConfiguration/securityTokenHandlers/securityTokenHandlerConfiguration/audienceUris/add_ and set **value** attribute to **App ID URI** you specified, when creating Active Directory Application. If you don't remember, you can find it in **Configuration** tab of you Active Directory Application.
+
 	<system.identityModel>
 		<identityConfiguration>
 			<securityTokenHandlers>
@@ -64,6 +66,9 @@ Find element **system.identityModel** and go to element _system.identityModel/id
 Find **wsFederation** element in **system.identityModel.services** element. Change following attributes:
 * **issuer**: replace {active_directory_id} with unique identifier from **Federation Metadata Document** URL that can be found in **View Endpoints** window.
 * **realm**: set to **App ID URI** (from Configuration tab).
+
+Web.config fragment
+
 	<system.identityModel.services>
 		<federationConfiguration>
 			<cookieHandler requireSsl="true" />
