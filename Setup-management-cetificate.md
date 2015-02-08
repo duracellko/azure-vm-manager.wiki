@@ -105,4 +105,4 @@ Browse for public key certificate file that you exported.
 
 Now, when your management certificate is uploaded, your application can manage virtual machines in your Windows Azure subscription.
 
-Next step is to [Setup Active Directory](Setup_active_directory).
+Next step is to [Setup Active Directory](Setup Active Directory).
