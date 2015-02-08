@@ -77,6 +77,8 @@ Open **Web.config** file in Web folder of deployment package.
 * Find setting **WindowsAzureClientCertificatePassword** and paste encrypted password into value attribute.
 * Find setting **WindowsAzureClientCertificate** and verify that the path is correct for your private key certificate.
 
+Web.config fragment
+
 	<appSettings>
 		...
 		<add key="WindowsAzureSubscriptionID" value="{subscription_id}" />
