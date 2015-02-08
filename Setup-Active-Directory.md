@@ -104,4 +104,4 @@ On the next page user password is shown. Either save it in safe place or send it
 
 Now user is created. This user can login to your Simple Azure Virtual Machine Manager.
 
-Next step is to [Deploy Web site](Deploy_web_site)
+Next step is to [Deploy Web site](Deploy web site)
